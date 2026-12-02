@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Shopping Cart</h1>
+            <p>Manage your products using JavaScript Arrays</p>
+        </header>
+
+        <section class="add-product">
+            <h2>Add New Product</h2>
+
+            <div class="form">
+                <input type="text" id="productName" placeholder="Product name">
+                <input type="number" id="productPrice" placeholder="Price">
+                <button id="addBtn">Add Product</button>
+            </div>
+        </section>
+
+        <section class="tools">
+            <input type="text" id="searchInput" placeholder="Search product...">
+
+            <div class="filter-buttons">
+                <button id="allBtn">All Products</button>
+                <button id="cheapBtn">Under ₹1000</button>
+                <button id="expensiveBtn">₹1000 and above</button>
+            </div>
+        </section>
+
+        <section class="cart-section">
+            <div class="cart-heading">
+                <h2>Your Products</h2>
+                <span id="totalItems">Total Items: 0</span>
+            </div>
+
+            <div id="productList" class="product-list">
+                <!-- Products will appear here -->
+            </div>
+
+            <div class="summary">
+                <h3 id="totalPrice">Total: ₹0</h3>
+                <button id="removeFirstBtn">Remove First</button>
+                <button id="removeLastBtn">Remove Last</button>
+                <button id="clearBtn">Clear Cart</button>
+            </div>
+        </section>
+
+        <section class="extra-tools">
+            <h2>Array Operations</h2>
+            <button id="showFirstBtn">Show First Product</button>
+            <button id="showLastBtn">Show Last Product</button>
+            <button id="showCopyBtn">Show Cart Copy</button>
+            <button id="sortBtn">Sort by Price</button>
+            <p id="result">Results will appear here.</p>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
