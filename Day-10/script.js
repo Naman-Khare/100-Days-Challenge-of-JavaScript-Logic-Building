@@ -74,3 +74,12 @@ let products = {
 console.log(Object.keys(products))
 console.log(Object.values(products))
 console.log(Object.entries(products))
+
+// task - 7
+let mobiles = {
+    brand: "Samsung",
+    model: "S25",
+    price: 80000
+};
+
+let {brand , model , price} = mobiles;
