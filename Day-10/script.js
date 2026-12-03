@@ -62,3 +62,15 @@ let mobile = {
         console.log(this.brand + this.model);
     }
 }
+
+// task - 6
+let products = {
+    name: "Laptop",
+    brand: "Acer",
+    price: 65000,
+    category: "Electronics"
+};
+
+console.log(Object.keys(products))
+console.log(Object.values(products))
+console.log(Object.entries(products))
