@@ -41,3 +41,14 @@ console.log(employee.address.city);
 employee.address.state = "Madhya Pradesh";
 employee.address.pincode = 462001;
 console.log(employee);
+
+// task - 4
+let car = {
+    brand: "Toyota",
+    model: "Fortuner",
+    year: 2024,
+
+    start:function(){
+        console.log("Car Started")
+    }
+}
