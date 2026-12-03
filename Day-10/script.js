@@ -26,3 +26,18 @@ student.city = "Indore";
 student.College = "IIM";
 delete student.course;
 console.log(student);
+
+// Task - 3
+let employee = {
+    name: "Rahul",
+    salary: 30000,
+    address: {
+        city: "Delhi",
+        state: "Delhi"
+    }
+}; 
+
+console.log(employee.address.city);
+employee.address.state = "Madhya Pradesh";
+employee.address.pincode = 462001;
+console.log(employee);
