@@ -52,3 +52,13 @@ let car = {
         console.log("Car Started")
     }
 }
+
+// task - 5 
+let mobile = {
+    brand:"Samsung",
+    model:"S25",
+    price:80000,
+    showDetail:function(){
+        console.log(this.brand + this.model);
+    }
+}
