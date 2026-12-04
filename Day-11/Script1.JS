@@ -28,3 +28,17 @@ function analyzeEmail(){
     console.log(email.toLowerCase());
     console.log(email.split("@"));
 }
+
+// task - 3
+let sentence = "JavaScript is a powerful programming language";
+
+analyzeSentence();
+function analyzeSentence() {
+    console.log("Length:", sentence.length);
+    console.log("Uppercase:", sentence.toUpperCase());
+    console.log("Contains powerful:", sentence.includes("powerful"));
+    console.log("Index of programming:", sentence.indexOf("programming"));
+    console.log("Replaced:", sentence.replace("powerful", "amazing"));
+    console.log("Words:", sentence.split(" "));
+    console.log("Extracted word:", sentence.slice(0, 10));
+}
