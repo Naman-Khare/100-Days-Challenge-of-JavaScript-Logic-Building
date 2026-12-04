@@ -85,4 +85,17 @@ let mobiles = {
 let {brand , model , price} = mobiles;
 
 // task - 8 
-let
+let user = {
+    name: "Aman",
+    age: 21,
+    city: "Bhopal"
+};
+
+let newUser = {
+    ...user,
+    age:22,
+    course: "B.Tech"
+}
+
+console.log(user)
+console.log(newUser)
