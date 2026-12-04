@@ -42,3 +42,18 @@ function analyzeSentence() {
     console.log("Words:", sentence.split(" "));
     console.log("Extracted word:", sentence.slice(0, 10));
 }
+
+
+// task - 4
+let text = "  hello javascript world  ";
+
+modifyString();
+function modifyString() {
+    let newChar = text.trim();
+    newChar = newChar.charAt(0).toUpperCase() + newChar.slice(1);
+    newChar = newChar.replace("javascript", "JS");
+    let words = newChar.split(" ");
+    console.log("Original String:", text);
+    console.log("Modified String:", newChar);
+    console.log("Words Array:", words);
+}
