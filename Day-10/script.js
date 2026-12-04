@@ -83,3 +83,6 @@ let mobiles = {
 };
 
 let {brand , model , price} = mobiles;
+
+// task - 8 
+let
