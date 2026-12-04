@@ -99,3 +99,18 @@ let newUser = {
 
 console.log(user)
 console.log(newUser)
+
+// task - 9
+let student = {
+    name: "Rahul",
+    age: 20
+};
+
+let course = {
+    subject: "JavaScript",
+    duration: "3 Months"
+};
+
+let studentDetails = Object.assign({},student,course);
+
+console.log(studentDetails);
