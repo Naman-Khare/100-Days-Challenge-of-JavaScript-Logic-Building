@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Number Lab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app">
+        <header class="header">
+            <p class="tag">YOUR RANDOM LAB</p>
+            <h1>Random Number Generator</h1>
+            <p class="subtitle">Set your range. Generate your luck.</p>
+        </header>
+
+        <section class="generator-card">
+
+            <div class="result-box">
+                <span>YOUR RESULT</span>
+                <h2 id="result">?</h2>
+                <p id="message">Ready to generate?</p>
+            </div>
+
+            <div class="range-inputs">
+                <div class="input-group">
+                    <label for="minNumber">Minimum</label>
+                    <input type="number" id="minNumber" placeholder="e.g. 1">
+                </div>
+
+                <div class="input-group">
+                    <label for="maxNumber">Maximum</label>
+                    <input type="number" id="maxNumber" placeholder="e.g. 100">
+                </div>
+            </div>
+
+            <button id="generateBtn">Generate Number</button>
+
+            <button id="diceBtn" class="dice-btn">
+                🎲 Roll Dice (1–6)
+            </button>
+
+            <p id="error" class="error"></p>
+
+        </section>
+
+        <footer>
+            Built with JavaScript • Random Number Lab
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
