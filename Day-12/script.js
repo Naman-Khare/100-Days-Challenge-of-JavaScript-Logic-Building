@@ -30,3 +30,14 @@ function performMathOperations(){
     Math.min(...numbers);
     Math.random();
 }
+
+// task - 3
+generateRandomNumber();
+function generateRandomNumber() {
+    let random1 = Math.floor(Math.random() * 100) + 1;
+    console.log("1-100:", random1);
+    let dice = Math.floor(Math.random() * 6) + 1;
+    console.log("Dice:", dice);
+    let random2 = Math.floor(Math.random() * 101) + 100;
+    console.log("100-200:", random2);
+}
