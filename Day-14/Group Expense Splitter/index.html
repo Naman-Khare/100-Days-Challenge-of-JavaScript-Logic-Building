@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Group Expense Splitter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <div class="splitter">
+            <h1>Expense Splitter</h1>
+            <p>Split your bill with friends easily.</p>
+
+            <div class="input-group">
+                <label for="bill">Total Bill (₹)</label>
+                <input type="number" id="bill" placeholder="Enter total bill">
+            </div>
+
+            <div class="input-group">
+                <label for="people">Number of People</label>
+                <input type="number" id="people" placeholder="Enter people count">
+            </div>
+
+            <div class="input-group">
+                <label for="tip">Tip Percentage (%)</label>
+                <input type="number" id="tip" placeholder="Enter tip percentage">
+            </div>
+
+            <button id="splitBtn">Split Bill</button>
+
+            <p id="error"></p>
+
+            <div class="summary">
+                <h3>Bill Summary</h3>
+                <p>Original Bill: ₹<span id="originalBill">0.00</span></p>
+                <p>Tip Amount: ₹<span id="tipAmount">0.00</span></p>
+                <p>Total Amount: ₹<span id="totalBill">0.00</span></p>
+
+                <h2>Per Person: ₹<span id="perPerson">0.00</span></h2>
+
+                <p id="message"></p>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
