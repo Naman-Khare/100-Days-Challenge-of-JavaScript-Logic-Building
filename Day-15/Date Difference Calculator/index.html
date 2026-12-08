@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Date Difference Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <div class="calculator">
+            <h1>Date Calculator</h1>
+            <p>Find the difference between two dates.</p>
+
+            <div class="input-group">
+                <label for="startDate">Start Date</label>
+                <input type="date" id="startDate">
+            </div>
+
+            <div class="input-group">
+                <label for="endDate">End Date</label>
+                <input type="date" id="endDate">
+            </div>
+
+            <button id="calculateBtn">Calculate Difference</button>
+
+            <p id="error"></p>
+
+            <div class="result">
+                <h3>Date Difference</h3>
+                <h2><span id="days">0</span> Days</h2>
+                <p id="message"></p>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
