@@ -1,0 +1,99 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #111827;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    padding: 20px;
+}
+
+.calculator {
+    background: #1f2937;
+    padding: 30px;
+    border-radius: 16px;
+}
+
+h1 {
+    margin-bottom: 8px;
+}
+
+.calculator > p {
+    color: #9ca3af;
+    margin-bottom: 25px;
+}
+
+.input-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #4b5563;
+    border-radius: 8px;
+    background: #374151;
+    color: white;
+    font-size: 16px;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.result {
+    margin-top: 25px;
+    padding: 20px;
+    background: #374151;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.age-details {
+    display: flex;
+    justify-content: space-around;
+    margin: 25px 0;
+}
+
+.age-details h2 {
+    color: #60a5fa;
+    font-size: 30px;
+}
+
+.age-details p {
+    color: #9ca3af;
+}
+
+#error {
+    color: #f87171;
+    margin-top: 12px;
+}
+
+#message {
+    color: #4ade80;
+}
