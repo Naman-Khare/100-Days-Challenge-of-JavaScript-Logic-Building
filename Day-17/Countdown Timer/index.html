@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countdown Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <div class="timer-card">
+            <h1>Countdown Timer</h1>
+            <p>Make every second count.</p>
+
+            <div class="input-group">
+                <label for="targetDate">Select Target Date & Time</label>
+                <input type="datetime-local" id="targetDate">
+            </div>
+
+            <button id="startBtn">Start Countdown</button>
+
+            <p id="error"></p>
+
+            <div class="countdown">
+                <div class="time-box">
+                    <h2 id="days">00</h2>
+                    <p>Days</p>
+                </div>
+                <div class="time-box">
+                    <h2 id="hours">00</h2>
+                    <p>Hours</p>
+                </div>
+                <div class="time-box">
+                    <h2 id="minutes">00</h2>
+                    <p>Minutes</p>
+                </div>
+                <div class="time-box">
+                    <h2 id="seconds">00</h2>
+                    <p>Seconds</p>
+                </div>
+            </div>
+
+            <p id="message"></p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
