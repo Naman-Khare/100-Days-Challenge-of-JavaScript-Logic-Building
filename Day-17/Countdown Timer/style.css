@@ -1,0 +1,103 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #10131c;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 650px;
+}
+
+.timer-card {
+    background: #1b2030;
+    padding: 40px 30px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 10px 35px #0005;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.timer-card > p {
+    color: #aab2c5;
+    margin-bottom: 30px;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #414b63;
+    border-radius: 8px;
+    background: #101827;
+    color: white;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: #6578ed;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 25px;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.time-box {
+    flex: 1;
+    background: #101827;
+    padding: 20px 8px;
+    border-radius: 10px;
+}
+
+.time-box h2 {
+    color: #8292ff;
+    font-size: 32px;
+}
+
+.time-box p {
+    color: #aab2c5;
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+#error {
+    color: #ff7777;
+}
+
+#message {
+    margin-top: 25px;
+    color: #8fe0ad;
+}
