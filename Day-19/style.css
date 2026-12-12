@@ -1,0 +1,105 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #10131c;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 90%;
+    max-width: 550px;
+}
+
+.timer-card {
+    background: #1b2030;
+    padding: 40px 25px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.timer-card > p {
+    color: #aab2c5;
+    margin-bottom: 25px;
+}
+
+.modes {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 35px;
+}
+
+.mode {
+    padding: 10px 15px;
+    border: 1px solid #414b63;
+    border-radius: 8px;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+}
+
+.mode.active {
+    background: #6578ed;
+    border-color: #6578ed;
+}
+
+.timer {
+    background: #101827;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.timer h2 {
+    font-size: 65px;
+    color: #8292ff;
+    font-variant-numeric: tabular-nums;
+}
+
+#status {
+    color: #aab2c5;
+    margin-bottom: 25px;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.controls button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    background: #6578ed;
+    color: white;
+    cursor: pointer;
+}
+
+#pauseBtn {
+    background: #d69b42;
+}
+
+#resetBtn {
+    background: #d65361;
+}
+
+#message {
+    margin-top: 25px;
+    color: #8fe0ad;
+}
